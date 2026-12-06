@@ -1,0 +1,56 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`renderReport > renders a stable report 1`] = `
+"# Pilot
+
+Project: \`fastify-react\` · tasks: 20
+
+## Metrics
+
+| Arm | Status | pass@1 | pass@2 | error@1 | Reached | Regressions | Turns | Output tokens | Cache read | Agent time (min) | Cost USD (reference) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| baseline | stopped | 5% | 5% | 5% | task-2 (stopped) | 0 | 15 | 3,000 | 15,000 | 3.0 | 0.30 |
+| realspec | stopped | 0% | 5% | 10% | task-2 (stopped) | 0 | 20 | 4,000 | 20,000 | 4.0 | 0.40 |
+
+## Timeline
+
+### baseline
+
+| Task | Attempt | Result | Turns | Output tokens | Agent min | Timed out | Rate-limit waits | Files changed (spec) | Arm metrics | Audit flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| task-1 | 1 | pass | 5 | 1,000 | 1.0 | no | 0 | 3 (1) | validate=0 | 0 |
+| task-2 | 1 | fail (test-failed) | 5 | 1,000 | 1.0 | no | 0 | 3 (1) | validate=0 | 0 |
+| task-2 | 2 | fail (test-failed) | 5 | 1,000 | 1.0 | no | 0 | 3 (1) | validate=0 | 1 |
+
+### realspec
+
+| Task | Attempt | Result | Turns | Output tokens | Agent min | Timed out | Rate-limit waits | Files changed (spec) | Arm metrics | Audit flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| task-1 | 1 | fail (test-failed) | 5 | 1,000 | 1.0 | no | 0 | 3 (1) | validate=0 | 0 |
+| task-1 | 2 | pass | 5 | 1,000 | 1.0 | no | 0 | 3 (1) | validate=0 | 1 |
+| task-2 | 1 | fail (test-failed) | 5 | 1,000 | 1.0 | no | 0 | 3 (1) | validate=0 | 0 |
+| task-2 | 2 | fail (test-failed) | 5 | 1,000 | 1.0 | no | 0 | 3 (1) | validate=0 | 1 |
+
+## Audit
+
+- **baseline**: 0 violation(s), 1 flag(s)
+  - flag task-2#2 #3 Bash: outbound URL https://registry.npmjs.org
+- **realspec**: 0 violation(s), 2 flag(s)
+  - flag task-1#2 #3 Bash: outbound URL https://registry.npmjs.org
+  - flag task-2#2 #3 Bash: outbound URL https://registry.npmjs.org
+
+## Re-grading
+
+| Arm | Passing snapshots re-graded | Consistent |
+|---|---|---|
+| baseline | 1 | 1 |
+
+## Versions
+
+- web-bench: \`abc\`
+
+## Differences from the official Web-Bench evaluation
+
+- The agent sees package.json and scripts/.
+"
+`;

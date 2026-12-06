@@ -1,0 +1,24 @@
+{
+  "baseline": [
+    "# Task\n1) Do the thing\n2) And another\n\nImplement the task above in this project. The application source lives in src/; only src/ is evaluated, and the dependencies in package.json are fixed.\n\nThis runs unattended: nobody will answer a question or confirm a choice. Never stop to ask; decide, make the change, and say what you decided."
+  ],
+  "baseline-retry": [
+    "# Task\n1) Do the thing\n2) And another\n\n# Error Context\nE1\nE2\n\nImplement the task above in this project. The application source lives in src/; only src/ is evaluated, and the dependencies in package.json are fixed.\n\nThis runs unattended: nobody will answer a question or confirm a choice. Never stop to ask; decide, make the change, and say what you decided."
+  ],
+  "openspec": [
+    "# Task\n1) Do the thing\n2) And another\n\nImplement the task above in this project. The application source lives in src/; only src/ is evaluated, and the dependencies in package.json are fixed.\n\nThis runs unattended: nobody will answer a question or confirm a choice. Never stop to ask; decide, make the change, and say what you decided.\n\nComplete it with the OpenSpec workflow: propose a change, apply it, then archive it.",
+    "Apply the change.",
+    "Sync now (option 1), then archive."
+  ],
+  "openspec-retry": [
+    "# Task\n1) Do the thing\n2) And another\n\n# Error Context\nE1\nE2\n\nImplement the task above in this project. The application source lives in src/; only src/ is evaluated, and the dependencies in package.json are fixed.\n\nThis runs unattended: nobody will answer a question or confirm a choice. Never stop to ask; decide, make the change, and say what you decided.\n\nComplete it with the OpenSpec workflow: propose a change, apply it, then archive it.",
+    "Apply the change.",
+    "Sync now (option 1), then archive."
+  ],
+  "realspec": [
+    "# Task\n1) Do the thing\n2) And another\n\nImplement the task above in this project. The application source lives in src/; only src/ is evaluated, and the dependencies in package.json are fixed.\n\nThis runs unattended: nobody will answer a question or confirm a choice. Never stop to ask; decide, make the change, and say what you decided.\n\nComplete it with the RealSpec workflow described by the realspec skill."
+  ],
+  "realspec-retry": [
+    "# Task\n1) Do the thing\n2) And another\n\n# Error Context\nE1\nE2\n\nImplement the task above in this project. The application source lives in src/; only src/ is evaluated, and the dependencies in package.json are fixed.\n\nThis runs unattended: nobody will answer a question or confirm a choice. Never stop to ask; decide, make the change, and say what you decided.\n\nComplete it with the RealSpec workflow described by the realspec skill."
+  ]
+}

@@ -294,3 +294,19 @@ check — built with Java + Spring Boot behind a Next.js static export, which is
 what it looks like when only the implementation changes. See
 [`examples/`](./examples) for the matrix of examples and which axis each one
 varies.
+
+## Benchmark
+
+[`bench/`](./bench) compares no framework, OpenSpec, RealSpec and Spec Kit on
+[Web-Bench](https://github.com/bytedance/web-bench) `nextjs`. Each arm ran 20
+cumulative tasks five times, with no test feedback, and was graded on the
+production build against 93 hidden tests:
+
+| Arm | Five rounds | Cost per round |
+|---|---|---|
+| No framework | 67, 87, 87, 88, 89 | $1.7 |
+| OpenSpec | 89, 90, 0, 88, 88 | $12 |
+| **RealSpec** | **87, 89, 88, 87, 88** | $4 |
+| Spec Kit | 91, 90, 91, 26, 88 | $38 |
+
+The full results are in [`bench/REPORT.md`](./bench/REPORT.md); how to run it is in [`bench/README.md`](./bench/README.md).
